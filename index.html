@@ -168,3 +168,230 @@
 
 </body>
 </html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mickey & Boo | Strategy, Automation & AI Consulting</title>
+  <style>
+    :root {
+      --bg: #0a0a0a;
+      --surface: #141414;
+      --border: #262626;
+      --text: #ffffff;
+      --muted: #a3a3a3;
+      --gold: #facc15;
+      --gold-hover: #fde047;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { text-decoration: none; color: inherit; }
+    .container { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+
+    /* Navbar */
+    header {
+      position: sticky; top: 0; z-index: 50;
+      background: rgba(10, 10, 10, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 16px 24px; max-width: 1120px; margin: 0 auto;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; font-weight: 700; font-size: 1.2rem; }
+    .logo-badge {
+      width: 36px; height: 36px; border-radius: 50%;
+      background: var(--gold); color: #000; font-weight: 800; font-size: 0.85rem;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .gold { color: var(--gold); }
+    .nav-links { display: flex; align-items: center; gap: 24px; font-size: 0.9rem; color: #d4d4d4; }
+    .nav-links a:hover { color: var(--gold); }
+    .btn-sm {
+      background: var(--gold); color: #000 !important; font-weight: 700;
+      padding: 8px 16px; border-radius: 8px;
+    }
+    @media (max-width: 680px) {
+      .nav-links a:not(.btn-sm) { display: none; }
+    }
+
+    /* Hero */
+    .hero { text-align: center; padding: 80px 24px 96px; max-width: 900px; margin: 0 auto; }
+    .pill {
+      display: inline-block; background: rgba(250, 204, 21, 0.12);
+      color: var(--gold); border: 1px solid rgba(250, 204, 21, 0.35);
+      font-size: 0.75rem; font-weight: 700; letter-spacing: 0.05em;
+      padding: 6px 14px; border-radius: 999px; margin-bottom: 24px;
+    }
+    h1 { font-size: clamp(2.2rem, 5vw, 3.6rem); font-weight: 800; line-height: 1.15; letter-spacing: -0.02em; }
+    .hero p { color: var(--muted); font-size: 1.125rem; max-width: 660px; margin: 24px auto 0; }
+    .hero-actions { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; margin-top: 40px; }
+    .btn-primary {
+      background: var(--gold); color: #000; font-weight: 700;
+      padding: 15px 30px; border-radius: 12px; display: inline-block;
+    }
+    .btn-primary:hover { background: var(--gold-hover); }
+    .btn-outline {
+      border: 1px solid #404040; color: #fff; font-weight: 600;
+      padding: 15px 30px; border-radius: 12px; display: inline-block;
+    }
+    .btn-outline:hover { border-color: var(--gold); }
+
+    /* Metrics */
+    .metrics {
+      background: #111111; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);
+      padding: 40px 0;
+    }
+    .metrics-grid {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; text-align: center;
+    }
+    .metric-val { font-size: 1.9rem; font-weight: 800; color: var(--gold); }
+    .metric-lbl { font-size: 0.875rem; color: var(--muted); margin-top: 4px; }
+    @media (max-width: 680px) { .metrics-grid { grid-template-columns: repeat(2, 1fr); } }
+
+    /* About */
+    .section { padding: 88px 0; }
+    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
+    @media (max-width: 768px) { .two-col { grid-template-columns: 1fr; } }
+    h2 { font-size: clamp(1.8rem, 3.5vw, 2.4rem); font-weight: 800; line-height: 1.2; }
+    .about-text p { color: #d4d4d4; margin-top: 20px; }
+    .about-text p + p { color: var(--muted); }
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 18px; padding: 32px;
+    }
+    .card h3 { color: var(--gold); font-size: 1.25rem; margin-bottom: 20px; }
+    .feature-item { padding-bottom: 16px; margin-bottom: 16px; border-bottom: 1px solid var(--border); }
+    .feature-item:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+    .feature-item strong { display: block; font-size: 1rem; }
+    .feature-item span { font-size: 0.9rem; color: var(--muted); }
+
+    /* Services */
+    .services-wrap { background: #0f0f0f; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .center-head { text-align: center; max-width: 600px; margin: 0 auto 52px; }
+    .center-head p { color: var(--muted); margin-top: 10px; }
+    .cards-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    @media (max-width: 820px) { .cards-3 { grid-template-columns: 1fr; } }
+    .service-card {
+      background: var(--bg); border: 1px solid var(--border);
+      border-radius: 18px; padding: 32px;
+    }
+    .num-box {
+      width: 40px; height: 40px; border-radius: 10px; background: var(--gold);
+      color: #000; font-weight: 800; display: flex; align-items: center; justify-content: center;
+      margin-bottom: 20px;
+    }
+    .service-card h3 { font-size: 1.2rem; margin-bottom: 10px; }
+    .service-card p { font-size: 0.92rem; color: var(--muted); }
+
+    /* Testimonial */
+    .quote-box {
+      max-width: 820px; margin: 0 auto; text-align: center;
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 20px; padding: 44px 32px;
+    }
+    .quote-box p { font-size: 1.3rem; font-style: italic; color: #f5f5f5; }
+    .quote-box footer { margin-top: 20px; color: var(--gold); font-weight: 700; font-size: 0.92rem; }
+
+    /* Contact CTA */
+    .cta-box {
+      max-width: 780px; margin: 0 auto 88px; background: var(--gold); color: #000;
+      border-radius: 22px; padding: 48px 28px; text-align: center;
+    }
+    .cta-box h2 { color: #000; }
+    .cta-box p { color: #171717; font-weight: 500; margin-top: 12px; }
+    .cta-buttons { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; margin-top: 32px; }
+    .btn-dark {
+      background: #000; color: #fff; font-weight: 700;
+      padding: 15px 28px; border-radius: 12px; display: inline-block;
+    }
+    .btn-dark-outline {
+      border: 2px solid #000; color: #000; font-weight: 700;
+      padding: 13px 28px; border-radius: 12px; display: inline-block;
+    }
+
+    /* Footer */
+    footer.site-footer {
+      border-top: 1px solid var(--border); padding: 32px 24px;
+      text-align: center; font-size: 0.875rem; color: #737373;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="nav">
+      <a href="#" class="brand">
+        <span class="logo-badge">M&amp;B</span>
+        <span>Mickey <span class="gold">&amp;</span> Boo</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#testimonial">Results</a>
+        <a href="#contact" class="btn-sm">Book a Call</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <span class="pill">ESTABLISHED 2015 • AI &amp; GROWTH CONSULTING</span>
+    <h1>Scale Smarter: <span class="gold">Strategy, Automation &amp; AI</span> That Turn Ideas Into Repeatable Growth.</h1>
+    <p>We help startups, SMEs, and enterprises build, automate, and scale—saving 30%+ in operational overhead through intelligent systems and high-converting digital execution.</p>
+    <div class="hero-actions">
+      <a href="#contact" class="btn-primary">Start Your Project</a>
+      <a href="#services" class="btn-outline">Explore Services</a>
+    </div>
+  </section>
+
+  <section class="metrics">
+    <div class="container metrics-grid">
+      <div><div class="metric-val">2015</div><div class="metric-lbl">Year Founded</div></div>
+      <div><div class="metric-val">50+</div><div class="metric-lbl">Trusted Clients</div></div>
+      <div><div class="metric-val">30%+</div><div class="metric-lbl">Efficiency Saved</div></div>
+      <div><div class="metric-val">11+ Yrs</div><div class="metric-lbl">Proven Execution</div></div>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="container two-col">
+      <div class="about-text">
+        <h2>Building Smarter Businesses Since 2015.</h2>
+        <p><strong>Mickey &amp; Boo</strong> is a next-generation business consulting and digital execution firm helping startups, SMEs, and enterprises build, automate, and scale.</p>
+        <p>We bridge the gap between high-level growth strategy and hands-on technical execution. By combining AI-driven automation, data-backed growth roadmaps, and modern digital design, we turn ambitious ideas into repeatable revenue engines.</p>
+      </div>
+      <div class="card">
+        <h3>Why Partner With Us</h3>
+        <div class="feature-item">
+          <strong>End-to-End Strategy &amp; Execution</strong>
+          <span>From brand identity and web platforms to automated sales workflows under one roof.</span>
+        </div>
+        <div class="feature-item">
+          <strong>Certified AI-Driven Expertise</strong>
+          <span>Practical AI tools and automations built to cut repetitive work—not hype.</span>
+        </div>
+        <div class="feature-item">
+          <strong>Built for UK &amp; Global Markets</strong>
+          <span>Agile delivery tailored for fast-moving founders and established teams.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="section services-wrap">
+    <div class="container">
+      <div class="center-head">
+        <h2>Core Capabilities</h2>
+        <p>Everything you need to launch, automate, and scale cleanly.</p>
+      </div>
+      <div class="cards-3">
+        <div class="service-card">
