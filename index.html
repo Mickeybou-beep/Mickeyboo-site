@@ -1,11 +1,170 @@
 <!DOCTYPE html>
-<html>
+<html lang="en" class="scroll-smooth">
 <head>
-  <title>Mickeyboo</title>
-  <meta charset="utf-8">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mickey & Boo | Strategy, Automation & AI Consulting</title>
+  <script src="https://tailwindcss.com"></script>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  </style>
 </head>
-<body>
-  <h1>🎉 Hello from mickeyboo.uk</h1>
-  <p>This is a static website hosted with Cloudflare Pages.</p>
+<body class="bg-neutral-950 text-white antialiased">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50 bg-neutral-950/90 backdrop-blur border-b border-neutral-800">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3">
+        <span class="w-9 h-9 rounded-full bg-yellow-400 text-black font-extrabold flex items-center justify-center text-sm">M&B</span>
+        <span class="font-bold text-xl tracking-tight">Mickey <span class="text-yellow-400">&</span> Boo</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-8 text-sm text-neutral-300">
+        <a href="#about" class="hover:text-yellow-400 transition">About</a>
+        <a href="#services" class="hover:text-yellow-400 transition">Services</a>
+        <a href="#testimonial" class="hover:text-yellow-400 transition">Results</a>
+        <a href="#contact" class="bg-yellow-400 text-black font-semibold px-4 py-2 rounded-lg hover:bg-yellow-300 transition">Book a Call</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="max-w-6xl mx-auto px-6 pt-20 pb-24 text-center">
+    <span class="inline-block bg-yellow-400/10 text-yellow-400 border border-yellow-400/30 text-xs font-semibold px-3 py-1 rounded-full mb-6">
+      ESTABLISHED 2015 • AI & GROWTH CONSULTING
+    </span>
+    <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight leading-tight max-w-4xl mx-auto">
+      Scale Smarter: <span class="text-yellow-400">Strategy, Automation & AI</span> That Turn Ideas Into Repeatable Growth.
+    </h1>
+    <p class="text-neutral-400 text-lg md:text-xl max-w-2xl mx-auto mt-6">
+      We help startups, SMEs, and enterprises build, automate, and scale—saving 30%+ in operational overhead through intelligent systems and high-converting digital execution.
+    </p>
+    <div class="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
+      <a href="#contact" class="bg-yellow-400 text-black font-bold px-8 py-4 rounded-xl hover:bg-yellow-300 transition">
+        Start Your Project
+      </a>
+      <a href="#services" class="border border-neutral-700 text-white font-semibold px-8 py-4 rounded-xl hover:border-yellow-400 transition">
+        Explore Services
+      </a>
+    </div>
+  </section>
+
+  <!-- Trust Metrics -->
+  <section class="border-y border-neutral-800 bg-neutral-900/50">
+    <div class="max-w-6xl mx-auto px-6 py-10 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+      <div>
+        <p class="text-3xl font-extrabold text-yellow-400">2015</p>
+        <p class="text-sm text-neutral-400 mt-1">Year Founded</p>
+      </div>
+      <div>
+        <p class="text-3xl font-extrabold text-yellow-400">50+</p>
+        <p class="text-sm text-neutral-400 mt-1">Trusted Clients</p>
+      </div>
+      <div>
+        <p class="text-3xl font-extrabold text-yellow-400">30%+</p>
+        <p class="text-sm text-neutral-400 mt-1">Efficiency Saved</p>
+      </div>
+      <div>
+        <p class="text-3xl font-extrabold text-yellow-400">11+ Yrs</p>
+        <p class="text-sm text-neutral-400 mt-1">Proven Execution</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Company Overview -->
+  <section id="about" class="max-w-6xl mx-auto px-6 py-24 grid md:grid-cols-2 gap-12 items-center">
+    <div>
+      <h2 class="text-3xl md:text-4xl font-bold">Building Smarter Businesses Since 2015.</h2>
+      <p class="text-neutral-300 mt-6 leading-relaxed">
+        <strong>Mickey & Boo</strong> is a next-generation business consulting and digital execution firm helping startups, SMEs, and enterprises build, automate, and scale.
+      </p>
+      <p class="text-neutral-400 mt-4 leading-relaxed">
+        We bridge the gap between high-level growth strategy and hands-on technical execution. By combining AI-driven automation, data-backed growth roadmaps, and modern digital design, we turn ambitious ideas into repeatable revenue engines.
+      </p>
+    </div>
+    <div class="bg-neutral-900 border border-neutral-800 rounded-2xl p-8 space-y-5">
+      <h3 class="text-xl font-bold text-yellow-400">Why Partner With Us</h3>
+      <div class="border-b border-neutral-800 pb-4">
+        <p class="font-semibold">End-to-End Strategy & Execution</p>
+        <p class="text-sm text-neutral-400 mt-1">From brand identity and web platforms to automated sales workflows under one roof.</p>
+      </div>
+      <div class="border-b border-neutral-800 pb-4">
+        <p class="font-semibold">Certified AI-Driven Expertise</p>
+        <p class="text-sm text-neutral-400 mt-1">Practical AI tools and automations built to cut repetitive work—not hype.</p>
+      </div>
+      <div>
+        <p class="font-semibold">Built for UK & Global Markets</p>
+        <p class="text-sm text-neutral-400 mt-1">Agile delivery tailored for fast-moving founders and established teams.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="bg-neutral-900/40 border-y border-neutral-800 py-24">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="text-center max-w-2xl mx-auto">
+        <h2 class="text-3xl md:text-4xl font-bold">Core Capabilities</h2>
+        <p class="text-neutral-400 mt-3">Everything you need to launch, automate, and scale cleanly.</p>
+      </div>
+      <div class="grid md:grid-cols-3 gap-8 mt-14">
+        <div class="bg-neutral-950 border border-neutral-800 p-8 rounded-2xl hover:border-yellow-400/60 transition">
+          <div class="w-10 h-10 rounded-lg bg-yellow-400 text-black font-bold flex items-center justify-center mb-5">01</div>
+          <h3 class="text-xl font-bold">AI & Workflow Automation</h3>
+          <p class="text-neutral-400 text-sm mt-3 leading-relaxed">
+            Custom AI integrations, CRM pipelines, and operational automations that eliminate manual bottlenecks and save 30%+ in overhead.
+          </p>
+        </div>
+        <div class="bg-neutral-950 border border-neutral-800 p-8 rounded-2xl hover:border-yellow-400/60 transition">
+          <div class="w-10 h-10 rounded-lg bg-yellow-400 text-black font-bold flex items-center justify-center mb-5">02</div>
+          <h3 class="text-xl font-bold">Growth & Business Strategy</h3>
+          <p class="text-neutral-400 text-sm mt-3 leading-relaxed">
+            Go-to-market roadmaps, process audits, and scalable operating systems engineered for predictable revenue growth.
+          </p>
+        </div>
+        <div class="bg-neutral-950 border border-neutral-800 p-8 rounded-2xl hover:border-yellow-400/60 transition">
+          <div class="w-10 h-10 rounded-lg bg-yellow-400 text-black font-bold flex items-center justify-center mb-5">03</div>
+          <h3 class="text-xl font-bold">Web, Brand & Product Design</h3>
+          <p class="text-neutral-400 text-sm mt-3 leading-relaxed">
+            High-converting landing pages, brand identities, and digital experiences designed to turn visitors into loyal clients.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonial -->
+  <section id="testimonial" class="max-w-4xl mx-auto px-6 py-24 text-center">
+    <blockquote class="bg-neutral-900 border border-neutral-800 rounded-2xl p-10">
+      <p class="text-xl md:text-2xl font-medium italic text-neutral-100">
+        “Mickey & Boo transformed our growth strategy and automated key processes — true partners in scaling our business.”
+      </p>
+      <footer class="mt-6 text-yellow-400 font-semibold text-sm">
+        — Founder, UK Tech Startup
+      </footer>
+    </blockquote>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="max-w-3xl mx-auto px-6 pb-24">
+    <div class="bg-yellow-400 text-black rounded-2xl p-10 text-center">
+      <h2 class="text-3xl font-extrabold">Ready to Scale Smarter?</h2>
+      <p class="mt-3 text-neutral-900 font-medium">
+        Tell us about your project or automation goals and we’ll respond within 24 hours.
+      </p>
+      <div class="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="mailto:hello@mickeyboo.uk" class="bg-black text-white font-bold px-8 py-4 rounded-xl hover:bg-neutral-800 transition">
+          Email hello@mickeyboo.uk
+        </a>
+        <a href="https://linkedin.com" target="_blank" class="border-2 border-black text-black font-bold px-8 py-4 rounded-xl hover:bg-black/10 transition">
+          Connect on LinkedIn
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-neutral-800 py-8 text-center text-sm text-neutral-500">
+    © 2015–2026 Mickey & Boo (mickeyboo.uk). All rights reserved.
+  </footer>
+
 </body>
 </html>
